@@ -1,0 +1,6 @@
+pandas #to read the data set
+numpy #to perform any ni=umric calculations
+Flask # to create various routes the webpage
+scikit-learn #to train the machine learning model
+joblib #to store the trained model
+gunicorn # to run flask
